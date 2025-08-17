@@ -1,0 +1,15 @@
+.list {
+  margin: 1rem auto;
+  padding: 0;
+  list-style: none;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.empty {
+  margin: 1rem auto;
+  max-width: 500px;
+  color: #666;
+}
